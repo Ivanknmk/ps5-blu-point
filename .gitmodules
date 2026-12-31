@@ -1,3 +1,6 @@
 [submodule "external/elfldr"]
 	path = external/elfldr
 	url = https://github.com/Gl0ttis/elfldr.git
+[submodule "autoloader"]
+	path = autoloader
+	url = https://github.com/itsPLK/ps5-unified-autoloader.git
